@@ -11,4 +11,5 @@ debian/debhelper-build-stamp
 debian/files
 debian/tmp/
 obj-x86_64-linux-gnu
+test-scripts/backup/
 *.pyc
